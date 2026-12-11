@@ -207,7 +207,8 @@ def build_report(snapshot: dict, alerts: list[dict]) -> str:
                 "",
                 f"- Severity: `{alert['severity']}`",
                 f"- Type: `{kind}`",
-                f"- Evidence: `{alert['evidence']}`",
+                # Process args are set by any local user; a backtick would break out of the code span.
+                f"- Evidence: `{str(alert['evidence']).replace('`', chr(39))}`",
                 f"- Recommended next step: {NEXT_STEPS.get(kind, 'Review this alert with the original device snapshot.')}",
                 "",
             ]
