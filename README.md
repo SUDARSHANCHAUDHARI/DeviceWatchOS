@@ -77,7 +77,9 @@ python3 main.py --sample data/samples/device-snapshot.json --out-dir reports
 Generated outputs in `reports/`:
 
 - `snapshot.json` — raw collected telemetry
-- `summary.json` — dashboard-friendly summary
+- `alerts.json` — generated alerts
+- `alert-timeline.md` — chronological alert timeline
+- `dashboard-summary.json` — dashboard-friendly summary
 - `report.md` — Markdown health and security report
 
 ## Project Structure
