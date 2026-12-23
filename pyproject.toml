@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "devicewatchos"
-version = "1.0.0"
+version = "1.0.1"
 description = "Security and health monitoring MVP for Linux devices, kiosks, signage players, and edge systems"
 readme = "README.md"
 license = { file = "LICENSE" }
